@@ -1,5 +1,5 @@
 # Hoşgeldiniz! 👋
-- [🇦🇿 Aze](https://github.com/LogicLords/logiclords/wiki/azeHone)
+- [🇦🇿 Aze](https://github.com/LogicLords/logiclords/wiki/azeHome)
 - [🇬🇧 Eng](https://github.com/LogicLords/logiclords/wiki/engHome)
 ## Biz Kimiz? 🚀
 Merhaba, biz Emil ve Qiyas. Yazılım dünyasında yeni bir soluk olmak ve geniş bir kitleye hitap etmek için bir araya geldik. Amacımız, yazılımı öğretmek ve bir topluluk oluşturmak. Bunu da muhteşem projeler yaparak gerçekleştireceğiz. Yazılımla gelişen dünyada bir hız treni gibi insanları taşımak istiyoruz.
