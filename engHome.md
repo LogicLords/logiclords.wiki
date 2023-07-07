@@ -19,3 +19,4 @@ We use many languages in our projects. These include Python, JavaScript, PHP, Re
 
 ## More... 🎉
 You can follow us on our social media accounts and be informed about our latest projects, events and opportunities. Let's be a new breath together in the software world!
+- [Social Accounts](https://t.me/logiclordssocial)
