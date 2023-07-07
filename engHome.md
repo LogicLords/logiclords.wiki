@@ -1,5 +1,5 @@
 # Welcome! 👋
-- [🇦🇿 Aze](https://github.com/LogicLords/logiclords/wiki/azeHone)
+- [🇦🇿 Aze](https://github.com/LogicLords/logiclords/wiki/azeHome)
 - [🇹🇷 Tr](https://github.com/LogicLords/logiclords/wiki/trHome)
 
 ## Who Are We? 🚀
